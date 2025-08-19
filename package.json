@@ -1,0 +1,101 @@
+{
+  "name": "cdp-wallet-onramp-kit",
+  "version": "1.2.0",
+  "description": "Complete toolkit for Coinbase Developer Platform (CDP) Embedded Wallets and Onramp integration with reusable components, utilities, and documentation",
+  "main": "dist/lib-index.js",
+  "types": "dist/lib-index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/components-index.ts",
+      "default": "./src/components-index.ts"
+    },
+    "./lib": {
+      "types": "./dist/lib/index.d.ts", 
+      "default": "./dist/lib/index.js"
+    },
+    "./components": {
+      "types": "./src/components/index.ts",
+      "default": "./src/components/index.ts"
+    }
+  },
+  "bin": {
+    "cdp-wallet-onramp-kit": "bin/cdp-wallet-onramp-kit.js",
+    "cdp-setup": "bin/cdp-setup.js",
+    "cdp-wallet-onramp": "bin/cdp-wallet-onramp.js",
+    "cdp-install": "bin/cdp-install.js"
+  },
+  "scripts": {
+    "build": "tsc --skipLibCheck",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "coinbase",
+    "cdp",
+    "embedded-wallet",
+    "onramp",
+    "offramp",
+    "wallet",
+    "blockchain",
+    "crypto",
+    "react",
+    "nextjs",
+    "components",
+    "hooks",
+    "base",
+    "ethereum",
+    "web3",
+    "fiat",
+    "payments"
+  ],
+  "author": "mustbeash",
+  "license": "MIT",
+  "files": [
+    "dist/",
+    "bin/",
+    "src/templates/",
+    "src/components/",
+    "src/lib/",
+    "src/hooks/",
+    "src/utils/",
+    "README.md"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.6",
+    "zod": "^3.22.4"
+  },
+  "peerDependencies": {
+    "@coinbase/cdp-core": ">=0.0.18",
+    "@coinbase/cdp-hooks": ">=0.0.18",
+    "@coinbase/cdp-react": ">=0.0.18",
+    "@coinbase/cdp-sdk": ">=1.33.0",
+    "framer-motion": ">=12.0.0",
+    "lucide-react": ">=0.263.0",
+    "next": ">=14.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mustbeash/cdp-wallet-onramp-kit"
+  },
+  "bugs": {
+    "url": "https://github.com/mustbeash/cdp-wallet-onramp-kit/issues"
+  },
+  "homepage": "https://github.com/mustbeash/cdp-wallet-onramp-kit#readme"
+}
